@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Childcare AI Tools - Warm, Friendly Design System */
+
+@layer base {
+  :root {
+    /* Warm cream background */
+    --background: 32 50% 97%;
+    --foreground: 220 20% 20%;
+
+    /* Slightly warmer card backgrounds */
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 20%;
+
+    /* Bright blue primary - friendly and trustworthy */
+    --primary: 213 94% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Soft peach secondary */
+    --secondary: 25 80% 95%;
+    --secondary-foreground: 220 20% 20%;
+
+    /* Muted cream tones */
+    --muted: 32 30% 92%;
+    --muted-foreground: 220 10% 45%;
+
+    /* Coral accent for playful touches */
+    --accent: 15 90% 65%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 32 20% 88%;
+    --input: 32 20% 88%;
+    --ring: 213 94% 50%;
+
+    --radius: 0.75rem;
+
+    /* Sidebar */
+    --sidebar-background: 32 40% 96%;
+    --sidebar-foreground: 220 20% 20%;
+    --sidebar-primary: 213 94% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 25 80% 95%;
+    --sidebar-accent-foreground: 220 20% 20%;
+    --sidebar-border: 32 20% 88%;
+    --sidebar-ring: 213 94% 50%;
+
+    /* Custom tokens */
+    --hero-gradient: linear-gradient(180deg, hsl(32 50% 97%) 0%, hsl(25 60% 94%) 100%);
+    --card-shadow: 0 4px 20px -4px hsl(220 20% 20% / 0.08);
+    --card-shadow-hover: 0 8px 30px -4px hsl(220 20% 20% / 0.12);
+    --button-shadow: 0 4px 14px -2px hsl(213 94% 50% / 0.4);
+  }
+
+  .dark {
+    --background: 220 20% 10%;
+    --foreground: 32 30% 95%;
+
+    --card: 220 20% 14%;
+    --card-foreground: 32 30% 95%;
+
+    --popover: 220 20% 14%;
+    --popover-foreground: 32 30% 95%;
+
+    --primary: 213 94% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 20% 18%;
+    --secondary-foreground: 32 30% 95%;
+
+    --muted: 220 20% 18%;
+    --muted-foreground: 220 10% 60%;
+
+    --accent: 15 90% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 20%;
+    --input: 220 20% 20%;
+    --ring: 213 94% 55%;
+
+    --sidebar-background: 220 20% 12%;
+    --sidebar-foreground: 32 30% 95%;
+    --sidebar-primary: 213 94% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 20% 18%;
+    --sidebar-accent-foreground: 32 30% 95%;
+    --sidebar-border: 220 20% 20%;
+    --sidebar-ring: 213 94% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'DM Sans', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .hero-section {
+    background: var(--hero-gradient);
+  }
+
+  .tool-card {
+    box-shadow: var(--card-shadow);
+    transition: all 0.3s ease;
+  }
+
+  .tool-card:hover {
+    box-shadow: var(--card-shadow-hover);
+  }
+
+  .btn-primary-glow {
+    box-shadow: var(--button-shadow);
+  }
+
+  .btn-primary-glow:hover {
+    box-shadow: 0 6px 20px -2px hsl(213 94% 50% / 0.5);
+  }
+}

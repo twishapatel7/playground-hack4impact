@@ -1,0 +1,4 @@
+project_id = "vssgycurzseygsqwqvua"
+
+[functions.marketing-ai]
+verify_jwt = false
